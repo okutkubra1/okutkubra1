@@ -27,5 +27,5 @@ Final-year **Computer Engineering** student at **Kayseri University** (Class of 
 ---
 
 ### Connect
-- **LinkedIn:** [Hatice Kübra Okut](https://www.linkedin.com/in/hatice-k%C3%BCbra-okut-178721357/)
+- **LinkedIn:** [Hatice Kübra Okut](https://www.linkedin.com/in/hatice-kubra-okut/)
 - **Email:** kubraokut2507@gmail.com
